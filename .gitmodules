@@ -4,6 +4,9 @@
 [submodule "groundstation-frontend-v3"]
 	path = groundstation-frontend-v3
 	url = https://github.com/McGillRocketTeam/groundstation-frontend-v3
+[submodule "444-final-project-group-29"]
+	path = 444-final-project-group-29
+	url = https://github.com/jacobkogut/444-final-project-group-29.git
 [submodule "comp520-compiler"]
 	path = comp520-compiler
-	url = https://github.com/jacobkogut/comp520-compiler.git
+	url = https://github.com/jacobkogut/comp520-compiler
