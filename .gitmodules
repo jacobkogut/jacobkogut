@@ -4,3 +4,6 @@
 [submodule "groundstation-frontend-v3"]
 	path = groundstation-frontend-v3
 	url = https://github.com/McGillRocketTeam/groundstation-frontend-v3
+[submodule "comp520-coursework-w2026"]
+	path = comp520-coursework-w2026
+	url = https://gitlab.cs.mcgill.ca/jkogut/comp520-coursework-w2026.git
