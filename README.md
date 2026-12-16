@@ -2,7 +2,7 @@
 
 I'm a Software Engineering student at McGill University with a Minor in Aerospace Engineering, passionate about **compilers**, **computer architecture**, **high-performance computing**, and **low-latency systems**.
 
-I'm particularly interested in the intersection of hardware and software — how an understanding of underlying hardware can be leveraged to build more efficient software, and how compilers can bridge the gap between increasingly complex hardware architectures and the abstractions programmers rely on.
+I'm particularly interested in the intersection of hardware and software, how an understanding of underlying hardware can be leveraged to build more efficient software, and how compilers can bridge the gap between increasingly complex hardware architectures and the abstractions programmers rely on.
 
 I've worked on everything from **latency-sensitive trading infrastructure** and **optimizing compilers** to **photonic circuit design**, **embedded systems**, and **rocket mission control software**.
 
@@ -21,11 +21,11 @@ I've worked on everything from **latency-sensitive trading infrastructure** and 
 ### Squarepoint Capital — Software Developer Intern
 *Market Data & Risk Tradeflow | C++, Python, Linux, Q*
 
-- **TCP Performance Optimization** — Designed benchmarking environments across multiple workload scenarios and improved TCP server throughput by **2–3×** using `TCP_CORK` to coalesce small writes.
+- **TCP Performance Optimization** — Designed benchmarking environments across multiple workload scenarios and improved TCP server throughput by **2–3×** using socket options.
 - **Low-Latency Telemetry Infrastructure** — Implemented latency-sensitive telemetry gathering within application hot paths, including a C++ shared-memory communication framework.
 - **Market Data Performance Tooling** — Designed a performant logarithmic histogram using bit manipulation, developed message rate and burst statistics, and created Prometheus/Grafana monitoring dashboards.
 - **Network Traffic Replay** — Built a Python multicast traffic replay tool to reproduce realistic exchange workloads for performance profiling and stress testing.
-- **Financial Position Keeping** — Implemented position-keeping logic in Q for electricity trading, collaborating with business analysts and quantitative researchers.
+- **Financial Position Keeping** — Implemented position-keeping logic in Q, collaborating with business analysts and quantitative researchers.
 - **Integration Testing & Deployment** — Upgraded an end-to-end integration testing platform to support a revamped position-keeping system before production rollout.
 
 ## 🔬 Research
